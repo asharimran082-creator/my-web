@@ -1,0 +1,165 @@
+<!--
+Single-file static website (HTML + CSS). 
+Instructions:
+1) Open this file in a browser to preview.
+2) Replace the <!-- ADSENSE_SNIPPET --> comment with your AdSense code once your AdSense account is approved.
+3) Edit content sections (Home / About / Privacy / Contact / Articles) as needed.
+4) To deploy: upload this file (index.html) to your hosting or GitHub Pages.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Site — Simple & Fast</title>
+  <meta name="description" content="A lightweight, responsive website ready for AdSense and traffic." />
+
+  <!-- Basic styling (tailored for clarity & speed) -->
+  <style>
+    :root{ --accent:#0ea5a4; --muted:#6b7280; --bg:#f8fafc; --card:#ffffff }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a; line-height:1.6}
+    .site{max-width:1000px; margin:28px auto; padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#34d399,#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:12px;text-decoration:none;color:var(--muted)}
+    .hero{background:linear-gradient(180deg,rgba(14,165,164,0.06),transparent);padding:20px;border-radius:12px;margin-top:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(6,8,15,0.06)}
+    h1{font-size:20px;margin:0}
+    .meta{color:var(--muted);font-size:13px;margin-top:8px}
+    footer{margin-top:28px;padding-top:16px;border-top:1px solid #e6edf2;color:var(--muted);font-size:13px}
+    .actions{margin-top:12px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;background:var(--accent);color:white;font-weight:600}
+
+    /* responsive article */
+    .article h2{margin:0 0 8px 0}
+    .article p{margin:8px 0}
+
+    /* small screens */
+    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}.logo{width:40px;height:40px}}
+
+    /* simple footer links */
+    .footer-links a{color:var(--muted);text-decoration:none;margin-right:12px}
+
+    /* contact form simple */
+    form label{display:block;margin-top:8px;font-size:13px}
+    input[type=text], input[type=email], textarea{width:100%;padding:8px;border-radius:8px;border:1px solid #e6edf2;margin-top:6px}
+    textarea{min-height:100px}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div style="font-weight:700">My Simple Site</div>
+          <div style="font-size:12px;color:var(--muted)">Fast • Lightweight • Ad-ready</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <h1>Welcome — tumhari website ab ready hai</h1>
+      <p class="meta">Yahan se tum apni posts, articles, ya portfolio show kar sakte ho. Ads ka placeholder neeche diya hai — AdSense code lagane ke baad ads show honge.</p>
+
+      <!-- AD PLACEHOLDER (replace with AdSense code when approved) -->
+      <div style="margin-top:12px;">
+        <!-- Replace this block with your AdSense script / ad unit code -->
+        <div class="card" style="text-align:center; padding:20px;">
+          <strong>Ad placeholder</strong>
+          <div style="color:var(--muted);margin-top:6px;font-size:13px">Replace this with your AdSense ad unit code</div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="articles" class="grid" aria-label="Latest articles">
+      <article class="card article">
+        <h2>How to start a blog (quick guide)</h2>
+        <div class="meta">Jan 1, 2025 • 3 min read</div>
+        <p>Start with 5 original articles, add About and Privacy pages, then apply to AdSense. Focus on one topic to grow traffic.</p>
+        <div class="actions"><a class="btn" href="#contact">Get help</a></div>
+      </article>
+
+      <article class="card article">
+        <h2>Free ways to get traffic</h2>
+        <div class="meta">Dec 18, 2024 • 4 min read</div>
+        <p>Share on social, make SEO-friendly titles, and post short sharable content to get initial visitors.</p>
+      </article>
+
+      <article class="card article">
+        <h2>Site speed & mobile tips</h2>
+        <div class="meta">Nov 3, 2024 • 2 min read</div>
+        <p>Keep images small, use compressed formats (WebP), and avoid heavy scripts — this site is intentionally lightweight.</p>
+      </article>
+    </section>
+
+    <section id="about" style="margin-top:18px">
+      <div class="card">
+        <h2>About</h2>
+        <p>This is a starter website created for you. Edit the text, replace images, and add your own branding. The layout works well for tech, tutorials, quotes, or fitness niche sites.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:16px">
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="meta">Want custom changes? Fill the form or email: <strong>you@domain.com</strong> (replace with your real address)</p>
+
+        <!-- Simple contact form (mailto fallback) -->
+        <form action="mailto:you@domain.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Type your message..."></textarea>
+          <div style="margin-top:12px"><button class="btn" type="submit">Send</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="privacy" style="margin-top:16px">
+      <div class="card">
+        <h2>Privacy & Terms</h2>
+        <p class="meta">A short privacy note (replace and expand to match your real policy):</p>
+        <p>This site uses cookies for basic functionality and may show third-party ads. We do not share personal data without consent.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+        <div>&copy; <span id="year"></span> My Simple Site</div>
+        <div class="footer-links">
+          <a href="#privacy">Privacy</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small helper script for year and smooth scroll
+    document.getElementById('year').innerText = new Date().getFullYear();
+    document.querySelectorAll('nav a, .footer-links a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        if(a.hash){
+          e.preventDefault();
+          const el = document.querySelector(a.hash);
+          if(el) el.scrollIntoView({behavior:'smooth'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>
